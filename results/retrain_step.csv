@@ -1,0 +1,3 @@
+step,accuracy,precision,recall,f1,test_set
+before (best model),0.708,0.778,0.583,0.667,held-out 40% of ours (n=48)
+after adding 72 of our reviews,0.75,0.8,0.667,0.727,held-out 40% of ours (n=48)
