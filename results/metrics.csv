@@ -1,0 +1,5 @@
+model,split,accuracy,precision,recall,f1
+TF-IDF + LogReg,val,0.875,1.0,0.8,0.889
+TF-IDF + LogReg,test,0.938,0.909,1.0,0.952
+DistilBERT,val,1.0,1.0,1.0,1.0
+DistilBERT,test,0.938,0.909,1.0,0.952
