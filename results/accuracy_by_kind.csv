@@ -1,0 +1,4 @@
+kind,base_correct,bert_correct,n
+AI fake,0.78,1.0,9
+genuine,0.67,0.75,12
+human fake,0.33,0.67,3
