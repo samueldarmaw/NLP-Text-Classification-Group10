@@ -1,0 +1,7 @@
+model,test_split,n,accuracy,fake_precision,fake_recall,fake_f1
+TF-IDF Logistic Regression,Flowerly official test,5660,0.9611307420494699,0.9687726942628904,0.9521770164168452,0.9604031677465803
+DistilBERT selected,Flowerly official test,5660,0.9906360424028269,0.9896686854292839,0.9914346895074947,0.9905509003387413
+TF-IDF Logistic Regression,Kaggle human-deceptive external test,1600,0.510625,0.7428571428571429,0.0325,0.06227544910179641
+DistilBERT selected,Kaggle human-deceptive external test,1600,0.504375,1.0,0.00875,0.01734820322180917
+TF-IDF Logistic Regression,Group 120 external test,120,0.65,0.75,0.45,0.5625
+DistilBERT selected,Group 120 external test,120,0.725,0.8857142857142857,0.5166666666666667,0.6526315789473685
